@@ -1,0 +1,424 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+    android:fillViewport="true"
+    tools:context=".SettingActivity">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:paddingHorizontal="@dimen/_12sdp"
+        android:paddingTop="@dimen/_9sdp">
+
+        <androidx.appcompat.widget.AppCompatImageButton
+            android:id="@+id/btnBack"
+            android:layout_width="@dimen/_22sdp"
+            android:layout_height="@dimen/_22sdp"
+            android:background="@android:color/transparent"
+            android:src="@drawable/ic_setting_back"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/txtHeaderSetting"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/_12sdp"
+            android:fontFamily="@font/manrope_bold"
+            android:text="@string/setting_header"
+            android:textColor="@color/color_313131"
+            android:textSize="@dimen/_14sdp"
+            app:layout_constraintStart_toEndOf="@+id/btnBack"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <View
+            android:id="@+id/viewMenu1"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_marginTop="@dimen/_18sdp"
+            android:layout_marginBottom="@dimen/_minus12sdp"
+            android:background="@drawable/bg_menu"
+            app:layout_constraintBottom_toBottomOf="@id/txtCheck"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/txtHeaderSetting" />
+
+        <androidx.appcompat.widget.AppCompatImageView
+            android:id="@+id/icLanguage"
+            android:layout_width="@dimen/_16sdp"
+            android:layout_height="@dimen/_16sdp"
+            android:layout_margin="@dimen/_12sdp"
+            android:src="@drawable/ic_language"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="@id/viewMenu1" />
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/txtLanguage"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/_9sdp"
+            android:layout_marginTop="@dimen/_12sdp"
+            android:fontFamily="@font/manrope_medium"
+            android:text="@string/setting_language"
+            android:textColor="@color/color_313131"
+            android:textSize="@dimen/_11sdp"
+            app:layout_constraintStart_toEndOf="@+id/icLanguage"
+            app:layout_constraintTop_toTopOf="@id/viewMenu1" />
+
+        <androidx.appcompat.widget.AppCompatImageButton
+            android:id="@+id/icLanguageSelect"
+            android:layout_width="@dimen/_16sdp"
+            android:layout_height="@dimen/_16sdp"
+            android:layout_margin="@dimen/_12sdp"
+            android:background="@android:color/transparent"
+            android:src="@drawable/ic_open"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="@id/viewMenu1" />
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/txtLanguageSelected"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/_12sdp"
+            android:layout_marginEnd="@dimen/_6sdp"
+            android:fontFamily="@font/manrope_medium"
+            android:text="@string/setting_language_english"
+            android:textColor="@color/color_9E9E9E"
+            android:textSize="@dimen/_11sdp"
+            app:layout_constraintEnd_toStartOf="@+id/icLanguageSelect"
+            app:layout_constraintTop_toTopOf="@id/viewMenu1" />
+
+        <androidx.appcompat.widget.AppCompatImageView
+            android:id="@+id/icFeedback"
+            android:layout_width="@dimen/_16sdp"
+            android:layout_height="@dimen/_16sdp"
+            android:layout_margin="@dimen/_12sdp"
+            android:src="@drawable/ic_feedback"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/txtLanguage" />
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/txtFeedback"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/_9sdp"
+            android:layout_marginTop="@dimen/_12sdp"
+            android:fontFamily="@font/manrope_medium"
+            android:text="@string/setting_feedback"
+            android:textColor="@color/color_313131"
+            android:textSize="@dimen/_11sdp"
+            app:layout_constraintStart_toEndOf="@+id/icFeedback"
+            app:layout_constraintTop_toBottomOf="@id/txtLanguage" />
+
+        <androidx.appcompat.widget.AppCompatImageButton
+            android:id="@+id/icFeedbackSelect"
+            android:layout_width="@dimen/_16sdp"
+            android:layout_height="@dimen/_16sdp"
+            android:layout_margin="@dimen/_12sdp"
+            android:background="@android:color/transparent"
+            android:src="@drawable/ic_open"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/txtLanguage" />
+
+        <androidx.appcompat.widget.AppCompatImageView
+            android:id="@+id/icPremium"
+            android:layout_width="@dimen/_16sdp"
+            android:layout_height="@dimen/_16sdp"
+            android:layout_margin="@dimen/_12sdp"
+            android:src="@drawable/ic_premium"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/txtFeedback" />
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/txtPremium"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/_9sdp"
+            android:layout_marginTop="@dimen/_12sdp"
+            android:fontFamily="@font/manrope_medium"
+            android:text="@string/setting_premium"
+            android:textColor="@color/color_313131"
+            android:textSize="@dimen/_11sdp"
+            app:layout_constraintStart_toEndOf="@+id/icFeedback"
+            app:layout_constraintTop_toBottomOf="@id/txtFeedback" />
+
+        <androidx.appcompat.widget.AppCompatImageButton
+            android:id="@+id/icPremiumSelect"
+            android:layout_width="@dimen/_16sdp"
+            android:layout_height="@dimen/_16sdp"
+            android:layout_margin="@dimen/_12sdp"
+            android:background="@android:color/transparent"
+            android:src="@drawable/ic_open"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/icFeedback" />
+
+        <androidx.appcompat.widget.AppCompatImageView
+            android:id="@+id/icCheck"
+            android:layout_width="@dimen/_16sdp"
+            android:layout_height="@dimen/_16sdp"
+            android:layout_margin="@dimen/_12sdp"
+            android:src="@drawable/ic_check_update"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/txtPremium" />
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/txtCheck"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/_9sdp"
+            android:layout_marginTop="@dimen/_12sdp"
+            android:fontFamily="@font/manrope_medium"
+            android:text="@string/setting_check_to_update"
+            android:textColor="@color/color_313131"
+            android:textSize="@dimen/_11sdp"
+            app:layout_constraintStart_toEndOf="@+id/icCheck"
+            app:layout_constraintTop_toBottomOf="@id/txtPremium" />
+
+        <androidx.appcompat.widget.AppCompatImageButton
+            android:id="@+id/icCheckSelect"
+            android:layout_width="@dimen/_16sdp"
+            android:layout_height="@dimen/_16sdp"
+            android:layout_margin="@dimen/_12sdp"
+            android:background="@android:color/transparent"
+            android:src="@drawable/ic_open"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/txtPremium" />
+
+        <View
+            android:id="@+id/viewMenu2"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_marginTop="@dimen/_18sdp"
+            android:layout_marginBottom="@dimen/_minus12sdp"
+            android:background="@drawable/bg_menu"
+            app:layout_constraintBottom_toBottomOf="@id/txtAboutUs"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/viewMenu1" />
+
+        <androidx.appcompat.widget.AppCompatImageView
+            android:id="@+id/icShare"
+            android:layout_width="@dimen/_16sdp"
+            android:layout_height="@dimen/_16sdp"
+            android:layout_margin="@dimen/_12sdp"
+            android:src="@drawable/ic_share"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="@id/viewMenu2" />
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/txtShare"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/_9sdp"
+            android:layout_marginTop="@dimen/_12sdp"
+            android:fontFamily="@font/manrope_medium"
+            android:text="@string/setting_share_app"
+            android:textColor="@color/color_313131"
+            android:textSize="@dimen/_11sdp"
+            app:layout_constraintStart_toEndOf="@+id/icShare"
+            app:layout_constraintTop_toTopOf="@id/viewMenu2" />
+
+        <androidx.appcompat.widget.AppCompatImageButton
+            android:id="@+id/icShareSelect"
+            android:layout_width="@dimen/_16sdp"
+            android:layout_height="@dimen/_16sdp"
+            android:layout_margin="@dimen/_12sdp"
+            android:background="@android:color/transparent"
+            android:src="@drawable/ic_open"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="@id/viewMenu2" />
+
+        <androidx.appcompat.widget.AppCompatImageView
+            android:id="@+id/icPolicy"
+            android:layout_width="@dimen/_16sdp"
+            android:layout_height="@dimen/_16sdp"
+            android:layout_margin="@dimen/_12sdp"
+            android:src="@drawable/ic_policy"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/txtShare" />
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/txtPolicy"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/_9sdp"
+            android:layout_marginTop="@dimen/_12sdp"
+            android:fontFamily="@font/manrope_medium"
+            android:text="@string/setting_policy"
+            android:textColor="@color/color_313131"
+            android:textSize="@dimen/_11sdp"
+            app:layout_constraintStart_toEndOf="@+id/icPolicy"
+            app:layout_constraintTop_toBottomOf="@id/txtShare" />
+
+        <androidx.appcompat.widget.AppCompatImageButton
+            android:id="@+id/icPolicySelect"
+            android:layout_width="@dimen/_16sdp"
+            android:layout_height="@dimen/_16sdp"
+            android:layout_margin="@dimen/_12sdp"
+            android:background="@android:color/transparent"
+            android:src="@drawable/ic_open"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/txtShare" />
+
+        <androidx.appcompat.widget.AppCompatImageView
+            android:id="@+id/icYoutube"
+            android:layout_width="@dimen/_16sdp"
+            android:layout_height="@dimen/_16sdp"
+            android:layout_margin="@dimen/_12sdp"
+            android:src="@drawable/ic_youtube"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/txtPolicy" />
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/txtYoutube"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/_9sdp"
+            android:layout_marginTop="@dimen/_12sdp"
+            android:fontFamily="@font/manrope_medium"
+            android:text="@string/setting_youtube"
+            android:textColor="@color/color_313131"
+            android:textSize="@dimen/_11sdp"
+            app:layout_constraintStart_toEndOf="@+id/icYoutube"
+            app:layout_constraintTop_toBottomOf="@id/txtPolicy" />
+
+        <androidx.appcompat.widget.AppCompatImageButton
+            android:id="@+id/icYoutubeSelect"
+            android:layout_width="@dimen/_16sdp"
+            android:layout_height="@dimen/_16sdp"
+            android:layout_margin="@dimen/_12sdp"
+            android:background="@android:color/transparent"
+            android:src="@drawable/ic_open"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/txtPolicy" />
+
+        <androidx.appcompat.widget.AppCompatImageView
+            android:id="@+id/icFacebook"
+            android:layout_width="@dimen/_16sdp"
+            android:layout_height="@dimen/_16sdp"
+            android:layout_margin="@dimen/_12sdp"
+            android:src="@drawable/ic_facebook"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/txtYoutube" />
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/txtFacebook"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/_9sdp"
+            android:layout_marginTop="@dimen/_12sdp"
+            android:fontFamily="@font/manrope_medium"
+            android:text="@string/setting_facebook"
+            android:textColor="@color/color_313131"
+            android:textSize="@dimen/_11sdp"
+            app:layout_constraintStart_toEndOf="@+id/icFacebook"
+            app:layout_constraintTop_toBottomOf="@id/txtYoutube" />
+
+        <androidx.appcompat.widget.AppCompatImageButton
+            android:id="@+id/icFacebookSelect"
+            android:layout_width="@dimen/_16sdp"
+            android:layout_height="@dimen/_16sdp"
+            android:layout_margin="@dimen/_12sdp"
+            android:background="@android:color/transparent"
+            android:src="@drawable/ic_open"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/txtYoutube" />
+
+        <androidx.appcompat.widget.AppCompatImageView
+            android:id="@+id/icAboutUs"
+            android:layout_width="@dimen/_16sdp"
+            android:layout_height="@dimen/_16sdp"
+            android:layout_margin="@dimen/_12sdp"
+            android:src="@drawable/ic_about_us"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/txtFacebook" />
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/txtAboutUs"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/_9sdp"
+            android:layout_marginTop="@dimen/_12sdp"
+            android:fontFamily="@font/manrope_medium"
+            android:text="@string/setting_about_us"
+            android:textColor="@color/color_313131"
+            android:textSize="@dimen/_11sdp"
+            app:layout_constraintStart_toEndOf="@+id/icAboutUs"
+            app:layout_constraintTop_toBottomOf="@id/txtFacebook" />
+
+        <androidx.appcompat.widget.AppCompatImageButton
+            android:id="@+id/icAboutUsSelect"
+            android:layout_width="@dimen/_16sdp"
+            android:layout_height="@dimen/_16sdp"
+            android:layout_margin="@dimen/_12sdp"
+            android:background="@android:color/transparent"
+            android:src="@drawable/ic_open"
+            app:layout_constraintBottom_toBottomOf="@id/viewMenu2"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/txtFacebook" />
+
+        <View
+            android:id="@+id/viewMenu3"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_marginTop="@dimen/_18sdp"
+            android:layout_marginBottom="@dimen/_minus12sdp"
+            android:background="@drawable/bg_menu"
+            app:layout_constraintBottom_toBottomOf="@id/txtMoreApp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/viewMenu2" />
+
+        <androidx.appcompat.widget.AppCompatImageView
+            android:id="@+id/icMoreApp"
+            android:layout_width="@dimen/_16sdp"
+            android:layout_height="@dimen/_16sdp"
+            android:layout_margin="@dimen/_12sdp"
+            android:src="@drawable/ic_more_app"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="@id/viewMenu3" />
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/txtMoreApp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/_9sdp"
+            android:layout_marginTop="@dimen/_12sdp"
+            android:fontFamily="@font/manrope_medium"
+            android:text="@string/setting_more_app"
+            android:textColor="@color/color_313131"
+            android:textSize="@dimen/_11sdp"
+            app:layout_constraintStart_toEndOf="@+id/icAboutUs"
+            app:layout_constraintTop_toTopOf="@id/viewMenu3" />
+
+        <androidx.appcompat.widget.AppCompatImageButton
+            android:id="@+id/icMoreAppSelect"
+            android:layout_width="@dimen/_16sdp"
+            android:layout_height="@dimen/_16sdp"
+            android:layout_margin="@dimen/_12sdp"
+            android:background="@android:color/transparent"
+            android:src="@drawable/ic_open"
+            app:layout_constraintBottom_toBottomOf="@id/viewMenu3"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="@id/viewMenu3" />
+
+        <androidx.appcompat.widget.AppCompatTextView
+            android:id="@+id/txtMoreAppAds"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/_6sdp"
+            android:layout_marginTop="@dimen/_12sdp"
+            android:background="@drawable/bg_ads"
+            android:fontFamily="@font/manrope_medium"
+            android:gravity="center"
+            android:text="@string/setting_more_app_ads"
+            android:textColor="@color/white"
+            android:textSize="@dimen/_8sdp"
+            app:layout_constraintStart_toEndOf="@+id/txtMoreApp"
+            app:layout_constraintTop_toTopOf="@id/viewMenu3" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</ScrollView>
